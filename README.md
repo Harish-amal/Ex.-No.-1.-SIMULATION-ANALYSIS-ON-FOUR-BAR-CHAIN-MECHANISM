@@ -21,7 +21,17 @@
 
 ## PROCEDURE:
 
+Step 1: Open Mech Analyzer and select the four-bar chain mechanism analysis module.
 
+Step 2: Enter the link lengths: fixed link AD = 120 mm, crank AB = 30 mm, coupler BC = 120 mm, and rocker CD = 60 mm.
+
+Step 3: Set the initial angle ∠BAD = 60° and fix link AD as the ground link.
+
+Step 4: Set crank AB to rotate clockwise at 100 rpm. Confirm that link CD is free to oscillate about point D.
+
+Step 5: Run the simulation and observe the mechanism through a complete crank rotation. Record the displacement and velocity of the links at the required crank positions.
+
+Step 6: Save or capture the simulation results, then report the displacement and velocity analysis with the mechanism diagram.
 
 
 ## Output:
