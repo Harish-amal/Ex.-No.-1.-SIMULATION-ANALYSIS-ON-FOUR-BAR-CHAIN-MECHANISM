@@ -20,11 +20,16 @@
 ###  ●	Geometry instruments.
 
 ## PROCEDURE:
-<img width="1007" height="475" alt="image" src="https://github.com/user-attachments/assets/6f8ea2d5-20cc-4a46-80ee-92c3e0457b17" />
+
+
 
 
 ## Output:
+<img width="985" height="563" alt="image" src="https://github.com/user-attachments/assets/93505faf-3c16-47af-ae9d-40262610b0e1" />
 
+<img width="982" height="437" alt="image" src="https://github.com/user-attachments/assets/4a4568a5-7266-4b96-abc8-690a005a67fa" />
+
+<img width="1007" height="475" alt="image" src="https://github.com/user-attachments/assets/6f8ea2d5-20cc-4a46-80ee-92c3e0457b17" />
 
 ### Name: Harish amal S
 ### Register Number: 26014406
